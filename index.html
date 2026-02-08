@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Wadi Farms Manager</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&family=Almarai:wght@300;400;700;800&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2563eb", // Blue 600
+              "primary-dark": "#1d4ed8", // Blue 700
+              "success": "#16a34a", // Green 600
+              "success-light": "#dcfce7", // Green 100
+              "danger": "#dc2626", // Red 600
+              "danger-light": "#fee2e2", // Red 100
+              "warning": "#ca8a04", // Yellow 600
+              "background-light": "#f8fafc", // Slate 50
+              "background-dark": "#020617", // Slate 950 (Darker for better contrast)
+              "surface-light": "#ffffff",
+              "surface-dark": "#1e293b", // Slate 800
+              "text-main-light": "#0f172a", // Slate 900
+              "text-main-dark": "#f8fafc", // Slate 50 (Brighter text)
+              "text-secondary-light": "#64748b", // Slate 500
+              "text-secondary-dark": "#cbd5e1", // Slate 300 (Lighter secondary text)
+              "border-light": "#e2e8f0", // Slate 200
+              "border-dark": "#334155", // Slate 700 (Lighter border for visibility)
+            },
+            fontFamily: {
+              "display": ["Almarai", "Cairo", "sans-serif"],
+              "body": ["Cairo", "Work Sans", "sans-serif"],
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "2xl": "1rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      /* Hide scrollbar for clean mobile UI */
+      .no-scrollbar::-webkit-scrollbar {
+          display: none;
+      }
+      .no-scrollbar {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+      body {
+        -webkit-tap-highlight-color: transparent;
+      }
+      .pb-safe {
+          padding-bottom: env(safe-area-inset-bottom, 20px);
+      }
+      /* Improved Input visibility in dark mode */
+      .dark input, .dark select {
+        color-scheme: dark;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.2.0",
+    "react/": "https://esm.sh/react@18.2.0/",
+    "react-dom": "https://esm.sh/react-dom@18.2.0?deps=react@18.2.0",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client?deps=react@18.2.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.22.3?deps=react@18.2.0,react-dom@18.2.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2.39.7",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-100 font-display antialiased text-text-main-light">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
